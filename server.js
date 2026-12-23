@@ -3,7 +3,7 @@ import dotenv from "dotenv";
 dotenv.config();
 const port = process.env.PORT;
 const app = express();
-app.use("/api/", (req, res) => {
+app.use("/", (req, res) => {
   res.send(`<h1 style="color:blue">Server is listening.... at port.</h1>`);
 });
 app.listen(port, () => {
